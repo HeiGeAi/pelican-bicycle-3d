@@ -1,0 +1,14 @@
+Licensing and source information
+
+This repository is a fork of hencter/pelican-bicycle-3d.
+The upstream snapshot incorporated here is:
+https://github.com/hencter/pelican-bicycle-3d/tree/99eb593672d2c77d3d07bcbf2c9f409e59c147d3
+
+That snapshot did not include a repository-wide license. This fork does
+not add a license grant for the upstream code, its assets, or the other
+material in this repository. Copyright remains with the respective
+rights holders. For permissions beyond those already granted, contact
+the relevant rights holder.
+
+Third-party libraries retain their own licenses. See the license files
+distributed with Three.js and Vite for the terms covering those packages.
